@@ -1,0 +1,572 @@
+/* =========================
+   РЖАКА_СМЕЯКА — СТИЛИ 2005
+   Настоящий подростковый сайт!!!
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000000;
+  background-image: 
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(255, 255, 255, 0.03) 2px,
+      rgba(255, 255, 255, 0.03) 4px
+    );
+  color: #FFFFFF;
+  font-family: "Arial", "Helvetica", sans-serif;
+  font-size: 12px;
+  padding: 10px;
+}
+
+a {
+  color: #00FFFF;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #FFFF00;
+  text-decoration: none;
+  background-color: #FF00FF;
+}
+
+/* === БЕГУЩАЯ СТРОКА === */
+.marquee-top {
+  background-color: #FF0000;
+  border: 2px solid #FFFF00;
+  padding: 5px 0;
+  margin-bottom: 10px;
+  font-family: "Comic Sans MS", cursive;
+  font-size: 14px;
+  font-weight: bold;
+  color: #FFFFFF;
+}
+
+/* === ХЕДЕР === */
+.header {
+  background-color: #000080;
+  border: 3px ridge #C0C0C0;
+  padding: 15px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.ascii-art {
+  font-family: "Courier New", monospace;
+  font-size: 10px;
+  color: #00FF00;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.header h1 {
+  font-family: "Impact", "Arial Black", sans-serif;
+  font-size: 48px;
+  color: #FFFF00;
+  text-shadow: 
+    3px 3px 0 #FF0000,
+    -1px -1px 0 #00FF00;
+  letter-spacing: 3px;
+  margin: 10px 0;
+}
+
+.subtitle {
+  font-family: "Comic Sans MS", cursive;
+  font-size: 18px;
+  color: #FF00FF;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.header-info {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.header-info a {
+  color: #00FFFF;
+  margin: 0 5px;
+  font-weight: bold;
+}
+
+/* === ВИДЖЕТЫ === */
+.widget-box {
+  background-color: #000040;
+  border: 2px outset #808080;
+  margin-bottom: 10px;
+  padding: 0;
+}
+
+.widget-title {
+  background: linear-gradient(to bottom, #4040FF, #000080);
+  color: #FFFFFF;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 5px 10px;
+  border-bottom: 2px solid #000000;
+  font-family: "Tahoma", sans-serif;
+}
+
+.widget-content {
+  padding: 10px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.online {
+  color: #00FF00;
+  font-weight: bold;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.highlight {
+  color: #FFFF00;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* === СЧЁТЧИК === */
+.counter {
+  font-family: "Courier New", monospace;
+  font-size: 24px;
+  font-weight: bold;
+  color: #00FF00;
+  background-color: #000000;
+  border: 2px inset #808080;
+  padding: 5px;
+  margin: 5px 0;
+  letter-spacing: 2px;
+}
+
+/* === WINAMP === */
+.winamp-player {
+  background-color: #2A2A2A;
+  border: 2px inset #808080;
+  padding: 5px;
+  margin: 5px;
+}
+
+.winamp-screen {
+  background-color: #000000;
+  border: 1px solid #00FF00;
+  padding: 5px;
+  margin-bottom: 5px;
+  font-family: "Courier New", monospace;
+}
+
+.track-name {
+  color: #00FF00;
+  font-size: 11px;
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+.track-info {
+  color: #00FF00;
+  font-size: 9px;
+  opacity: 0.7;
+}
+
+.track-time {
+  color: #FFFF00;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: right;
+  margin-top: 3px;
+}
+
+.winamp-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  margin-bottom: 5px;
+}
+
+.winamp-buttons button {
+  background-color: #404040;
+  color: #00FF00;
+  border: 1px outset #808080;
+  padding: 3px 8px;
+  font-family: "Courier New", monospace;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.winamp-buttons button:hover {
+  background-color: #00FF00;
+  color: #000000;
+}
+
+.equalizer {
+  display: flex;
+  justify-content: space-around;
+  height: 20px;
+  align-items: flex-end;
+}
+
+.eq-bar {
+  width: 8px;
+  background: linear-gradient(to top, #00FF00, #FFFF00, #FF0000);
+  animation: eq-bounce 0.5s ease-in-out infinite alternate;
+}
+
+.eq-bar:nth-child(1) { height: 40%; animation-delay: 0.1s; }
+.eq-bar:nth-child(2) { height: 70%; animation-delay: 0.2s; }
+.eq-bar:nth-child(3) { height: 50%; animation-delay: 0.3s; }
+.eq-bar:nth-child(4) { height: 90%; animation-delay: 0.4s; }
+.eq-bar:nth-child(5) { height: 60%; animation-delay: 0.5s; }
+.eq-bar:nth-child(6) { height: 80%; animation-delay: 0.1s; }
+.eq-bar:nth-child(7) { height: 45%; animation-delay: 0.2s; }
+.eq-bar:nth-child(8) { height: 75%; animation-delay: 0.3s; }
+
+@keyframes eq-bounce {
+  to { height: 30%; }
+}
+
+/* === СПИСОК ДРУЗЕЙ === */
+.friends-list {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+.friends-list li {
+  margin-bottom: 5px;
+}
+
+.friends-list a {
+  color: #00FFFF;
+  font-size: 11px;
+}
+
+/* === ФОТКИ === */
+.deco-gif {
+  width: 100%;
+  max-width: 200px;
+  border: 2px solid #FF00FF;
+  display: block;
+  margin: 0 auto;
+}
+
+/* === 88x31 КНОПКИ === */
+.buttons-88x31 {
+  background-color: transparent;
+  border: none;
+  padding: 10px;
+}
+
+.btn88 {
+  display: block;
+  width: 88px;
+  height: 31px;
+  margin: 3px auto;
+  text-align: center;
+  line-height: 31px;
+  font-family: "Arial", sans-serif;
+  font-size: 9px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #FFFFFF;
+  border: 1px solid #000000;
+}
+
+.btn88.rambler { background: linear-gradient(to bottom, #FF6600, #993300); }
+.btn88.mail { background: linear-gradient(to bottom, #0066CC, #003366); }
+.btn88.yandex { background: linear-gradient(to bottom, #FFCC00, #CC9900); color: #000000; }
+.btn88.lj { background: linear-gradient(to bottom, #000000, #333333); }
+.btn88.narod { background: linear-gradient(to bottom, #FF0066, #990033); }
+
+/* === ОСНОВНОЙ КОНТЕНТ === */
+.main-content {
+  padding-left: 10px;
+}
+
+.welcome-box {
+  background-color: #004000;
+  border: 3px double #00FF00;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.welcome-box h2 {
+  font-family: "Comic Sans MS", cursive;
+  font-size: 24px;
+  color: #FFFF00;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.welcome-box p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+.big-button {
+  display: inline-block;
+  background-color: #FF0000;
+  color: #FFFFFF;
+  font-family: "Impact", sans-serif;
+  font-size: 18px;
+  padding: 10px 20px;
+  border: 3px outset #FF6666;
+  text-decoration: none;
+  margin: 10px 0;
+  animation: button-pulse 1.5s infinite;
+}
+
+@keyframes button-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.big-button:hover {
+  background-color: #FFFF00;
+  color: #000000;
+  border-color: #FF0000;
+}
+
+/* === НОВОСТИ === */
+.news-section {
+  background-color: #000040;
+  border: 2px solid #0000FF;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.news-section h2 {
+  font-family: "Tahoma", sans-serif;
+  font-size: 20px;
+  color: #00FFFF;
+  border-bottom: 2px dashed #00FFFF;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+.news-item {
+  background-color: #000020;
+  border: 1px solid #000080;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.news-date {
+  font-family: "Courier New", monospace;
+  font-size: 11px;
+  color: #00FF00;
+  margin-bottom: 5px;
+}
+
+.news-item h3 {
+  font-family: "Tahoma", sans-serif;
+  font-size: 16px;
+  color: #FFFF00;
+  margin-bottom: 8px;
+}
+
+.news-item p {
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.tags {
+  font-size: 11px;
+  color: #808080;
+}
+
+.tags a {
+  color: #FF00FF;
+  margin-right: 5px;
+}
+
+/* === UNDER CONSTRUCTION === */
+.under-construction {
+  text-align: center;
+  background-color: #FFFF00;
+  color: #000000;
+  border: 3px dashed #FF0000;
+  padding: 15px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.thumbs-up {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 10px;
+}
+
+/* === ФУТЕР === */
+.footer {
+  background-color: #000040;
+  border: 2px ridge #C0C0C0;
+  padding: 20px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* === МЫ ТАКЖЕ ТУТ === */
+.also-here {
+  background-color: #1a1a40;
+  border: 2px solid #7289DA;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.also-here h3 {
+  font-family: "Comic Sans MS", cursive;
+  font-size: 16px;
+  color: #7289DA;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.also-links {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.also-links a {
+  display: inline-block;
+  background-color: #7289DA;
+  color: #FFFFFF;
+  font-family: "Impact", sans-serif;
+  font-size: 16px;
+  padding: 8px 20px;
+  border: 2px outset #99AAFF;
+  text-decoration: none;
+  letter-spacing: 1px;
+  animation: discord-pulse 2s infinite;
+}
+
+.also-links a:hover {
+  background-color: #FFFFFF;
+  color: #7289DA;
+  border-color: #7289DA;
+}
+
+@keyframes discord-pulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(114, 137, 218, 0.7); }
+  50% { transform: scale(1.05); box-shadow: 0 0 15px 5px rgba(114, 137, 218, 0.4); }
+}
+
+.also-hint {
+  font-size: 11px;
+  color: #808080;
+  font-style: italic;
+  text-align: center;
+  margin-top: 8px;
+}
+
+.disclaimer {
+  font-size: 9px;
+  color: #808080;
+  font-style: italic;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.4;
+}
+
+.footer-ascii {
+  font-family: "Courier New", monospace;
+  font-size: 20px;
+  color: #FF00FF;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 0 #000000;
+}
+
+.footer-links {
+  margin-bottom: 10px;
+  font-size: 12px;
+}
+
+.footer-links a {
+  color: #00FFFF;
+  margin: 0 5px;
+}
+
+.copyright {
+  font-size: 11px;
+  color: #808080;
+  margin-bottom: 5px;
+}
+
+.ie-notice {
+  font-family: "Courier New", monospace;
+  font-size: 9px;
+  color: #404040;
+  font-style: italic;
+}
+
+/* === АДАПТИВ (для мобильных) === */
+@media (max-width: 1024px) {
+  body {
+    padding: 5px;
+  }
+  
+  .header h1 {
+    font-size: 32px;
+  }
+  
+  .ascii-art {
+    font-size: 8px;
+  }
+}
+
+/* === НОВЫЙ ТЕГ === */
+.new-tag {
+  background-color: #FF0000;
+  color: #FFFFFF;
+  font-size: 9px;
+  font-weight: bold;
+  padding: 1px 4px;
+  margin-left: 5px;
+  animation: blink 1s infinite;
+}
+
+/* === DISCORD КНОПКА === */
+.big-button.discord-btn {
+  background-color: #7289DA;
+  margin-top: 5px;
+}
+
+.big-button.discord-btn:hover {
+  background-color: #FFFFFF;
+  color: #7289DA;
+}
+
+/* === О КОМАНДЕ === */
+.about-team {
+  background-color: #400040;
+  border: 3px ridge #FF00FF;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.about-team h2 {
+  font-family: "Comic Sans MS", cursive;
+  font-size: 20px;
+  color: #FF00FF;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.about-team p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.about-team .thumbs-up {
+  width: 100px;
+  height: 100px;
+}
